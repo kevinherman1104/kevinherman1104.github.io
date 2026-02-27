@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Kevin Herman — QA / Automation Engineer (SDET) in Berlin. Playwright, Appium, Selenium, Karate." />
+  <title>Kevin Herman — QA / Automation Engineer (SDET)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="bg" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="grain"></div>
+    </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">
+          <h1 class="title">Kevin Herman</h1>
+          <p class="subtitle" data-i18n="subtitle">QA / Automation Engineer (SDET) · Berlin, Germany</p>
+        </div>
+
+        <nav aria-label="Primary" class="nav" id="primaryNav">
+          <a href="#about" data-section="about" data-i18n="nav_about">About</a>
+          <a href="#skills" data-section="skills" data-i18n="nav_skills">Skills</a>
+          <a href="#experience" data-section="experience" data-i18n="nav_experience">Experience</a>
+          <a href="#projects" data-section="projects" data-i18n="nav_projects">Projects</a>
+          <a href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="actions">
+          <button id="langToggle" class="icon-btn" type="button" aria-label="Toggle language">
+            <span aria-hidden="true">EN/ID</span>
+          </button>
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">
+            <span aria-hidden="true">🌓</span>
+          </button>
+        </div>
+      </div>
+
+    <section class="hero" aria-label="Introduction">
+        <div class="hero-grid">
+            <div class="hero-left">
+                <p class="kicker" data-i18n="kicker">Automation that’s stable, readable, and CI-friendly.</p>
+                <p class="lead" data-i18n="lead">
+                    I build reliable test automation and quality gates for web & mobile products using Playwright, Appium,
+                    Selenium, and Karate — focused on stability, coverage, and release confidence.
+                </p>
+    
+                <div class="cta-row">
+                    <a class="button" href="#projects" data-i18n="cta_projects">View top projects</a>
+                    <a class="button secondary" href="assets/resume.pdf" data-i18n="cta_resume">Download CV (PDF)</a>
+                </div>
+    
+                <div class="chips" role="list" aria-label="Highlights">
+                    <span class="chip" role="listitem">Playwright</span>
+                    <span class="chip" role="listitem">Appium</span>
+                    <span class="chip" role="listitem">Karate API</span>
+                    <span class="chip" role="listitem">CI / Jenkins</span>
+                </div>
+    
+                <ul class="meta" aria-label="Profile links">
+                    <li><a id="lnkLinkedIn" href="https://linkedin.com/in/kevin-herman-otnieliem" rel="me">LinkedIn</a></li>
+                    <li><a id="lnkGitHub" href="https://github.com/kevinherman1104">GitHub</a></li>
+                    <li><a href="mailto:liemkevin1104@gmail.com">liemkevin1104@gmail.com</a></li>
+                </ul>
+    
+                <div class="quick-actions" aria-label="Quick actions">
+                    <button id="copyLinkedIn" class="button ghost" type="button" data-i18n="copy_linkedin">Copy
+                        LinkedIn</button>
+                    <button id="copyGitHub" class="button ghost" type="button" data-i18n="copy_github">Copy GitHub</button>
+                </div>
+            </div>
+    
+            <aside class="hero-right" aria-label="Highlights">
+                <div class="hero-card">
+                    <p class="hero-card-title">What I do</p>
+                    <p class="hero-card-body">
+                        Test automation for web/mobile/API, CI quality gates, and release confidence.
+                    </p>
+                    <div class="hero-stats" role="list">
+                        <div class="stat" role="listitem">
+                            <div class="stat-k">Focus</div>
+                            <div class="stat-v">Stability</div>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <div class="stat-k">Stack</div>
+                            <div class="stat-v">Playwright · Appium</div>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <div class="stat-k">Strength</div>
+                            <div class="stat-v">CI-friendly tests</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section id="about" class="section reveal" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="about_title">About</h2>
+      <p data-i18n="about_body">
+        QA / Automation Engineer with experience across web, mobile, and API testing. I improve automation coverage,
+        stabilize pipelines, and help teams ship safer releases.
+      </p>
+
+      <div class="mini-grid">
+        <article class="mini card">
+          <h3 data-i18n="about_enjoy_title">What I enjoy</h3>
+          <p class="muted" data-i18n="about_enjoy_body">Turning flaky tests into reliable signals and making CI a place teams can trust.</p>
+        </article>
+        <article class="mini card">
+          <h3 data-i18n="about_deliver_title">What I deliver</h3>
+          <p class="muted" data-i18n="about_deliver_body">Readable automation, quick feedback loops, and risk-based release checks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title" data-i18n="skills_title">Skills</h2>
+        <p class="muted" data-i18n="skills_hint">Filter by category.</p>
+      </div>
+
+      <div class="skill-filters" role="tablist" aria-label="Skill filters">
+        <button class="pill tab is-active" type="button" data-skill-filter="all" role="tab" aria-selected="true" data-i18n="skills_all">All</button>
+        <button class="pill tab" type="button" data-skill-filter="testing" role="tab" aria-selected="false" data-i18n="skills_testing">Testing</button>
+        <button class="pill tab" type="button" data-skill-filter="automation" role="tab" aria-selected="false" data-i18n="skills_automation">Automation</button>
+        <button class="pill tab" type="button" data-skill-filter="programming" role="tab" aria-selected="false" data-i18n="skills_programming">Programming</button>
+        <button class="pill tab" type="button" data-skill-filter="tools" role="tab" aria-selected="false" data-i18n="skills_tools">Tools</button>
+      </div>
+
+      <div class="skills-badges" id="skillsBadges" aria-label="Skill badges">
+        <!-- Badges injected by JS -->
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="skills_group_testing">Automation & Testing</h3>
+          <ul>
+            <li>Playwright (Web)</li>
+            <li>Appium / Maestro (Mobile)</li>
+            <li>Selenium (Web)</li>
+            <li>Karate (API)</li>
+            <li>Postman, TestRail</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="skills_group_prog">Programming</h3>
+          <ul>
+            <li>Java, Python</li>
+            <li>JavaScript, TypeScript</li>
+            <li>Kotlin, SQL</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="skills_group_tools">Tools & Platforms</h3>
+          <ul>
+            <li>Jira, Jenkins</li>
+            <li>AWS, MySQL, BigQuery</li>
+            <li>Proxyman / Charles Proxy</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal" aria-labelledby="exp-title">
+      <div class="section-head">
+        <h2 id="exp-title" data-i18n="exp_title">Experience</h2>
+        <p class="muted" data-i18n="exp_hint">Recent roles, summarized for quick scanning.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item card">
+          <div class="row">
+            <h3>Traveloka — Quality Assurance Engineer</h3>
+            <p class="muted small">Jan 2024 – Sep 2025</p>
+          </div>
+          <ul>
+            <li>Built and maintained regression automation for web & mobile (Appium + Playwright).</li>
+            <li>Improved automation passing rate and coverage; reduced manual effort via migration to automation.</li>
+            <li>Owned pre-production release validation and quality gates to reduce production hotfixes.</li>
+          </ul>
+        </li>
+
+        <li class="timeline-item card">
+          <div class="row">
+            <h3>R/GA — Quality Assurance Engineer</h3>
+            <p class="muted small">Oct 2023 – Jan 2024</p>
+          </div>
+          <ul>
+            <li>Manual + automation testing for websites; implemented Playwright automation from scratch.</li>
+          </ul>
+        </li>
+
+        <li class="timeline-item card">
+          <div class="row">
+            <h3>DANA Indonesia — SDET Intern</h3>
+            <p class="muted small">Feb 2022 – Oct 2023</p>
+          </div>
+          <ul>
+            <li>Maintained Selenium/Appium automation; improved stability and passing rate.</li>
+            <li>Supported UAT testing for authentication/security features.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="section reveal" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title" data-i18n="projects_title">Top Projects</h2>
+        <p class="muted" data-i18n="projects_hint">Click a project to open details.</p>
+      </div>
+
+      <div class="toolbar">
+        <span class="pill" id="projectsHint" aria-live="polite">Loading…</span>
+        <button id="refreshProjects" class="button ghost" type="button" data-i18n="projects_refresh">Refresh</button>
+      </div>
+
+      <div id="projects-grid" class="grid" aria-label="Project list"></div>
+
+      <p class="muted small" data-i18n="projects_screenshots_hint">
+        Tip: Add screenshots at <code>assets/projects/&lt;repo&gt;.png</code> (example: <code>assets/projects/Automation_Test.png</code>)
+      </p>
+    </section>
+
+    <section id="contact" class="section reveal" aria-labelledby="contact-title">
+      <div class="section-head">
+        <h2 id="contact-title" data-i18n="contact_title">Contact</h2>
+        <p class="muted" data-i18n="contact_hint">Quick ways to reach me.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="contact_email">Email</h3>
+          <p><a href="mailto:liemkevin1104@gmail.com">liemkevin1104@gmail.com</a></p>
+          <button id="copyEmail" class="button ghost" type="button" data-i18n="copy_email">Copy email</button>
+        </article>
+        <article class="card">
+          <h3>LinkedIn</h3>
+          <p><a href="https://linkedin.com/in/kevin-herman-otnieliem">linkedin.com/in/kevin-herman-otnieliem</a></p>
+        </article>
+        <article class="card">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/kevinherman1104">github.com/kevinherman1104</a></p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="muted small">© <span id="year"></span> Kevin Herman</p>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <dialog id="projectModal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project</h3>
+        <button id="closeModal" class="icon-btn" type="button" aria-label="Close dialog">✕</button>
+      </div>
+
+      <img id="modalImg" class="modal-img" alt="" loading="lazy" />
+
+      <p id="modalDesc" class="muted"></p>
+
+      <div class="modal-meta">
+        <span class="pill" id="modalLang">Language: —</span>
+        <span class="pill" id="modalStars">Stars: —</span>
+        <span class="pill" id="modalUpdated">Updated: —</span>
+      </div>
+
+      <div class="modal-actions">
+        <a id="modalRepoLink" class="button" href="#" target="_blank" rel="noopener" data-i18n="modal_open_repo">Open repo</a>
+        <a id="modalHomepageLink" class="button secondary" href="#" target="_blank" rel="noopener" data-i18n="modal_open_demo">Open demo</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
